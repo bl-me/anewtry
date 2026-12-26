@@ -1,2 +1,2 @@
 # anewtry
-it is a try for a new bird
+it is a try as a new bird
